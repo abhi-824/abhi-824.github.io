@@ -48,6 +48,15 @@ figcaption{font:600 .86rem monospace;color:#655f54;display:flex;justify-content:
 .dial:hover{translate:2px 0}
 .dial:active{translate:-4px 0;background-position-y:3px}
 @media(max-width:760px){.play figure{margin-top:10px;width:93%}}
+
+.housing::before,.housing::after{
+ content:"";position:absolute;top:49%;width:10%;height:25%;z-index:-1;pointer-events:none;
+ border-radius:28% 0 0 28% / 14% 0 0 14%;
+ background:linear-gradient(90deg,transparent 40%,#a73508 78%),linear-gradient(#ffac41,#ff7419 12%,#fc6011 81%,#dc470b);
+ box-shadow:inset 2px 3px 3px #ffd481,inset 0 -4px 5px #ac320688,0 4px #b03b0b,0 9px 9px -4px #84300a55
+}
+.housing::before{left:-7%}
+.housing::after{right:-7%;transform:scaleX(-1)}
 </style></head>
 <body id="top">
 <header class="wrap">
